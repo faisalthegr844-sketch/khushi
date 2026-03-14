@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Khushi Bangroo</title>
+
+<style>
+body{
+    background: green;
+    text-align:center;
+}
+canvas{
+    margin-top:200px;
+}
+</style>
+
+</head>
+
+<body>
+
+<canvas id="canvas" width="900" height="300"></canvas>
+
+<script>
+
+const canvas = document.getElementById("canvas");
+const ctx = canvas.getContext("2d");
+
+const text = "Khushi Bangroo";
+let i = 0;
+let x = 50;
+
+ctx.font = "40px Courier";
+ctx.fillStyle = "black";
+
+function drawLetter(){
+
+    if(i < text.length){
+        ctx.fillText(text[i], x, 150);
+        x += 30;
+        i++;
+    }
+}
+
+setInterval(drawLetter, 200);
+
+</script>
+
+</body>
+</html>
